@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+
+# Dataset files
+data/
+datasets/
+
+# Temporary files
+*.log
+*.tmp
+
+# Large segmentation checkpoint hosted separately
+models/best_unet_vit.pth
+models/best_deeplabv3_expC.pth

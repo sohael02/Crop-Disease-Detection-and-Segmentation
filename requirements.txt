@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+Pillow
+opencv-python
+scikit-learn
+tensorflow
+torch
+torchvision
+timm
+albumentations
+tqdm
+streamlit
